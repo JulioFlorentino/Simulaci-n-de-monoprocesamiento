@@ -1,0 +1,8 @@
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\bin\Debug\Monoprocesamiento.exe.config
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\bin\Debug\Monoprocesamiento.exe
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\bin\Debug\Monoprocesamiento.pdb
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\obj\Debug\Monoprocesamiento.csproj.AssemblyReference.cache
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\obj\Debug\Monoprocesamiento.csproj.CoreCompileInputs.cache
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\obj\Debug\Monoprocesamiento.exe
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\obj\Debug\Monoprocesamiento.pdb
+C:\Users\julio\source\repos\Monoprocesamiento\Monoprocesamiento\obj\Debug\Monoprocesamiento.exe.config
